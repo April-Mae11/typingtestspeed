@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="top-bar">
+    <div class="stats">
+      <span id="timer">Time: 0s</span>
+      <span id="wpm">WPM: 0</span>
+      <span id="accuracy">Accuracy: 0%</span>
+    </div>
+    <div class="controls">
+      <select id="levelSelect">
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+        <option value="super">Super Advanced</option>
+      </select>
+      <button id="startBtn">Start</button>
+      <button id="restartBtn">Restart</button>
+      <button id="resultBtn">Results</button>
+      <button id="leaderboardBtn">Leaderboard</button>
+    </div>
+  </div>
+
+  <div id="typingContainer">
+    <div id="startScreen" class="screen active">
+      <h1>Typing Speed Test</h1>
+      <p>Select your level and press Start to begin typing.</p>
+    </div>
+
+    <div id="typingScreen" class="screen">
+      <p id="paragraph"></p>
+      <input type="text" id="hiddenInput" autofocus />
+    </div>
+
+    <div id="resultScreen" class="screen">
+      <h2>Results Summary</h2>
+      <p id="finalWpm">WPM: 0</p>
+      <p id="finalAccuracy">Accuracy: 0%</p>
+      <p id="finalTime">Time: 0s</p>
+      <button id="backToStartBtn">Back to Start</button>
+    </div>
+  </div>
+
+  <div id="leaderboardModal" class="modal">
+    <div class="modal-content">
+      <h2>Leaderboard</h2>
+      <ul id="leaderboardList"></ul>
+      <button id="closeLeaderboard">Close</button>
+    </div>
+  </div>
+
+  <button class="theme-toggle" id="themeToggle">☀️</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
